@@ -1,20 +1,21 @@
 {
- "name": "panns_inference",
- "package": "panns-inference",
- "version": "1.0.0",
- "title": "مكتبة panns_inference للغة APL",
- "description": "مكتبة panns_inference للغة APL. كلمات عربية للغة APL تلف حزمة panns_inference.",
- "entry": "panns_inference_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "panns-inference"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "panns_inference"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-panns_inference"
+  "name": "panns_inference",
+  "package": "panns-inference",
+  "version": "1.0.0",
+  "title": "مكتبة panns_inference للغة APL",
+  "description": "مكتبة panns_inference للغة APL. كلمات عربية للغة APL تلف حزمة panns_inference. Needs torch (~2 GB); its metadata declares matplotlib, librosa and torchlibrosa but not torch.",
+  "entry": "panns_inference_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "panns-inference",
+    "torch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "panns_inference"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-panns_inference"
 }
